@@ -1,6 +1,6 @@
 ![laminariia · Python, AI systems, TypeScript](assets/cover.svg)
 
-**Владислав Ли** · Проектирую AI-системы на Python и разрабатываю веб-приложения на TypeScript. Рассматриваю предложения о работе.
+**Владислав Ли** · Проектирую AI-системы на Python и разрабатываю веб-приложения на TypeScript.
 
 [Написать в Telegram](https://t.me/laminar1a) · [Попробовать Bloom без камеры](https://laminariia.github.io/bloom/session/?test=1) · [English](https://github.com/laminariia/laminariia/blob/main/README.en.md)
 
