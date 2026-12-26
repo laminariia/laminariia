@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
+<title id="title">laminariia · Python / AI systems / TypeScript</title>
+<defs>
+ <linearGradient id="ocean" x2="1" y2=".3"><stop stop-color="#081e2b"/><stop offset="1" stop-color="#0b3341"/></linearGradient>
+ <linearGradient id="kelp" x1="0" y1=".85" x2="1" y2=".3"><stop stop-color="#124456"/><stop offset=".27" stop-color="#44dace"/><stop offset=".63" stop-color="#befac3"/><stop offset="1" stop-color="#36c8bb"/></linearGradient>
+ <clipPath id="crop"><rect width="1200" height="270" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1200" height="270" fill="url(#ocean)"/>
+<g fill="none" stroke="url(#kelp)" stroke-width="1.7">
+<path d="M410 315 C765 284 558 -150 820 125 S1045 68 1260 30"/>
+<path d="M417 315 C762 281 562 -145 822 128 S1048 64 1260 33"/>
+<path d="M423 315 C759 277 565 -140 824 130 S1050 59 1260 36"/>
+<path d="M430 315 C756 274 569 -134 826 133 S1053 55 1260 39"/>
+<path d="M437 315 C753 270 573 -129 828 136 S1056 50 1260 42"/>
+<path d="M443 315 C750 267 577 -124 830 138 S1059 46 1260 45"/>
+<path d="M450 315 C746 263 580 -119 832 141 S1061 41 1260 48"/>
+<path d="M457 315 C743 260 584 -113 834 144 S1064 37 1260 51"/>
+<path d="M463 315 C740 256 588 -108 836 146 S1067 32 1260 54"/>
+<path d="M470 315 C737 253 591 -103 838 149 S1069 28 1260 57"/>
+<path d="M477 315 C734 249 595 -98 840 152 S1072 23 1260 60"/>
+<path d="M483 315 C731 246 599 -92 842 154 S1075 19 1260 63"/>
+<path d="M490 315 C728 243 603 -87 844 157 S1078 14 1260 66"/>
+<path d="M497 315 C725 239 606 -82 846 160 S1080 10 1260 69"/>
+<path d="M503 315 C722 236 610 -77 848 162 S1083 5 1260 72"/>
+<path d="M510 315 C719 232 614 -71 850 165 S1086 1 1260 75"/>
+<path d="M517 315 C715 229 617 -66 852 168 S1088 -4 1260 78"/>
+<path d="M523 315 C712 225 621 -61 854 170 S1091 -8 1260 81"/>
+<path d="M530 315 C709 222 625 -56 856 173 S1094 -13 1260 84"/>
+<path d="M537 315 C706 218 629 -50 858 176 S1097 -17 1260 87"/>
+<path d="M543 315 C703 215 632 -45 860 178 S1099 -22 1260 90"/>
+<path d="M550 315 C700 212 636 -40 862 181 S1102 -26 1260 92"/>
+<path d="M557 315 C697 208 640 -35 865 184 S1105 -30 1260 95"/>
+<path d="M563 315 C694 205 643 -30 867 186 S1107 -35 1260 98"/>
+<path d="M570 315 C691 201 647 -24 869 189 S1110 -39 1260 101"/>
+<path d="M577 315 C688 198 651 -19 871 192 S1113 -44 1260 104"/>
+<path d="M583 315 C685 194 655 -14 873 194 S1116 -48 1260 107"/>
+<path d="M590 315 C681 191 658 -9 875 197 S1118 -53 1260 110"/>
+<path d="M597 315 C678 187 662 -3 877 200 S1121 -57 1260 113"/>
+<path d="M603 315 C675 184 666 2 879 202 S1124 -62 1260 116"/>
+<path d="M610 315 C672 180 669 7 881 205 S1126 -66 1260 119"/>
+<path d="M617 315 C669 177 673 12 883 208 S1129 -71 1260 122"/>
+<path d="M623 315 C666 174 677 18 885 210 S1132 -75 1260 125"/>
+<path d="M630 315 C663 170 681 23 887 213 S1135 -80 1260 128"/>
+<path d="M637 315 C660 167 684 28 889 216 S1137 -84 1260 131"/>
+<path d="M643 315 C657 163 688 33 891 218 S1140 -89 1260 134"/>
+<path d="M650 315 C654 160 692 39 893 221 S1143 -93 1260 137"/>
+<path d="M657 315 C650 156 695 44 895 224 S1145 -98 1260 140"/>
+<path d="M663 315 C647 153 699 49 897 226 S1148 -102 1260 143"/>
+<path d="M670 315 C644 149 703 54 899 229 S1151 -107 1260 146"/>
+<path d="M677 315 C641 146 707 60 901 232 S1154 -111 1260 149"/>
+<path d="M683 315 C638 142 710 65 903 234 S1156 -116 1260 152"/>
+<path d="M690 315 C635 139 714 70 905 237 S1159 -120 1260 155"/>
+</g>
+<g fill="#e1ffdc"><circle cx="839" cy="61" r="6"/><circle cx="1052" cy="190" r="3.5"/><circle cx="645" cy="85" r="3"/></g>
+<text x="58" y="146" fill="#f3fff9" font-family="Arial, Helvetica, sans-serif" font-size="108" font-weight="700" letter-spacing="-6">laminariia</text>
+<text x="65" y="203" fill="#94ecdc" font-family="Consolas, 'Courier New', monospace" font-size="25" letter-spacing="1.2">Python / AI systems / TypeScript</text>
+</g></svg>
