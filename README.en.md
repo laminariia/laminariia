@@ -18,6 +18,16 @@ I designed the architecture, wrote specifications, reviewed the code generated b
 
 [Architecture](https://github.com/laminariia/multi-agent-system#архитектура) · [Checkpoint storage](https://github.com/laminariia/multi-agent-system/blob/main/src/core/checkpoints.py) · [Tests](https://github.com/laminariia/multi-agent-system/blob/main/tests/integration/test_checkpoint_storage.py) · [My role](https://github.com/laminariia/multi-agent-system#как-велась-разработка)
 
+### [Origami](https://github.com/laminariia/Origami/blob/main/README.en.md) · AI-assisted game development
+
+<a href="https://github.com/laminariia/Origami/blob/main/README.en.md"><img align="right" width="31%" src="assets/origami.jpg" alt="Origami · the Paper City board on a writing desk"></a>
+
+On this **Unity and C#** team project, I connected the folding workshop to the board and turn-based battles. I gave Codex agents reproducible player scenarios, traced dependencies through MCP and checked the changes with tests and replays.
+
+I ran **6,720 simulated battles** in .NET 8 using the game's own C# rules to see how sticker choices affect different heroes.
+
+[AI workflow](https://github.com/laminariia/Origami/blob/main/README.en.md#working-with-ai-agents) · [A regression after restart](https://github.com/laminariia/Origami/blob/main/README.en.md#the-missing-turtle) · [Balance study](https://github.com/laminariia/Origami/blob/main/README.en.md#one-question-6720-battles)
+
 ### [Bloom](https://github.com/laminariia/bloom) · in-browser computer vision
 
 Bloom is a prototype for people practising arm movements after a stroke. Players use their arm to tend a virtual garden. MediaPipe tracks movement on the device. The analyser waits for the arm to return to its starting position before counting another repetition.

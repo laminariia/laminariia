@@ -18,6 +18,16 @@
 
 [Архитектура](https://github.com/laminariia/multi-agent-system#архитектура) · [Сохранение состояния](https://github.com/laminariia/multi-agent-system/blob/main/src/core/checkpoints.py) · [Тесты](https://github.com/laminariia/multi-agent-system/blob/main/tests/integration/test_checkpoint_storage.py) · [Моя роль](https://github.com/laminariia/multi-agent-system#как-велась-разработка)
 
+### [Origami](https://github.com/laminariia/Origami) · разработка игры с ИИ-агентами
+
+<a href="https://github.com/laminariia/Origami"><img align="right" width="31%" src="assets/origami.jpg" alt="Origami · карта Бумажного города на письменном столе"></a>
+
+В командной игре на **Unity и C#** я связал мастерскую оригами с картой и пошаговыми боями. В Codex задавал агентам сценарии, через MCP прослеживал связи в коде, а результат проверял тестами и повторами.
+
+Для настройки баланса я подключил те же правила к симулятору на .NET 8. В **6 720 боях** проверил, как выбор наклеек меняет тактику разных героев.
+
+[Работа с агентами](https://github.com/laminariia/Origami#разработка-с-ии) · [Ошибка после перезапуска](https://github.com/laminariia/Origami#черепаха-исчезала-после-перезапуска) · [Результаты эксперимента](https://github.com/laminariia/Origami#баланс-в-6720-боях)
+
 ### [Bloom](https://github.com/laminariia/bloom) · компьютерное зрение в браузере
 
 Прототип для занятий после инсульта. Игрок двигает рукой, чтобы полить грядку. MediaPipe отслеживает движение на устройстве. Следующий повтор можно засчитать только после возврата руки в исходное положение.
